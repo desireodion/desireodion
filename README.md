@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Desire 👋</h1>
+<h1 align="center">Hi, I'm Desire (´▽`ʃ♡ƪ)</h1>
 
 <p align="center">
   <b>Data analyst · Nigeria</b><br>
@@ -51,19 +51,19 @@ A practice analysis of a fictional UK investment firm: building a normalized Pos
 ## ᓚᘏᗢ Toolbox
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,postgres,git,github,jupyter,vscode" />
+  <img src="https://skillicons.dev/icons?i=py,postgres,git,github,jupyternotebook,vscode" />
 </p>
 
 - **Analysis:** Python (pandas), PostgreSQL (schema design, joins, CTEs, window functions)
 - **Visualization and apps:** Plotly, Streamlit, Excel dashboards
 - **Workflow:** Git and GitHub, Jupyter, VS Code
 
-## 📚 Currently learning
+## (o゜▽゜)o☆ Currently learning
 
 - Going deeper with SQL and Python for analysis
 - Dashboard design and storytelling, including a BI tool such as Power BI or Tableau
 
-## 📫 Find me
+## (✿◡‿◡) Find me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/desire-odion-87b82527b)
 ![Location](https://img.shields.io/badge/Nigeria-%F0%9F%87%B3%F0%9F%87%AC-green?style=for-the-badge)
