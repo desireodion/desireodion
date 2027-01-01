@@ -48,7 +48,7 @@ A practice analysis of a fictional UK investment firm: building a normalized Pos
 
 <!-- TODO: replace "Repo coming soon" with the link once you push it -->
 
-## (☞ﾟヮﾟ)☞ Toolbox
+## ᓚᘏᗢ Toolbox
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,postgres,git,github,jupyter,vscode" />
