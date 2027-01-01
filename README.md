@@ -19,7 +19,7 @@ I'm a data analyst from Nigeria, early in my career and learning by building rea
 
 My background is in International Relations, with hands-on experience writing reports and executive communications, so I care about explaining findings in plain language.
 
-## 📉 Featured project: LLM Economics & Adoption Dashboard
+## Featured project: LLM Economics & Adoption Dashboard
 
 **The question:** as LLMs got cheaper, who adopted them, and what did they build?
 
@@ -33,7 +33,7 @@ My background is in International Relations, with hands-on experience writing re
 
 <!-- TODO (optional): add a screenshot here using the full raw.githubusercontent.com link to an image in your project repo -->
 
-🔗 [Live dashboard](https://llm-economic-dashboard-a3j3fsuqxlomm7w88sy3vz.streamlit.app) · 💻 [Code and full write-up](https://github.com/desireodion/llm-economic-dashboard)
+🔗 [Live dashboard](https://llm-economic-dashboard-a3j3fsuqxlomm7w88sy3vz.streamlit.app) · ༼ つ ◕_◕ ༽つ [Code and full write-up](https://github.com/desireodion/llm-economic-dashboard)
 🛠 Python · pandas · PostgreSQL · Plotly · Streamlit
 
 ### How I work
@@ -42,13 +42,13 @@ My background is in International Relations, with hands-on experience writing re
 - **I test my own conclusions.** A second performance threshold changed my story, so the dashboard says so.
 - **I write down what the data can't show.** Caveats are part of the deliverable, not an afterthought.
 
-## 🏦 In progress: Hartwell & Vance Capital Partners analysis
+## In progress: Hartwell & Vance Capital Partners analysis
 
 A practice analysis of a fictional UK investment firm: building a normalized PostgreSQL database from raw CSVs, cleaning the data in SQL, drawing the ER diagram, and building an Excel dashboard for portfolio and assets under management. Repo coming soon.
 
 <!-- TODO: replace "Repo coming soon" with the link once you push it -->
 
-## 🧰 Toolbox
+## (☞ﾟヮﾟ)☞ Toolbox
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,postgres,git,github,jupyter,vscode" />
