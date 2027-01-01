@@ -1,4 +1,4 @@
-<h1 align="center">Hi, I'm Desire (´▽`ʃ♡ƪ)</h1>
+<h1 align="center">Hi, I'm Desire 👋</h1>
 
 <p align="center">
   <b>Data analyst · Nigeria</b><br>
@@ -34,7 +34,7 @@ My background is in International Relations, with hands-on experience writing re
 <!-- TODO (optional): add a screenshot here using the full raw.githubusercontent.com link to an image in your project repo -->
 
 🔗 [Live dashboard](https://llm-economic-dashboard-a3j3fsuqxlomm7w88sy3vz.streamlit.app) · ༼ つ ◕_◕ ༽つ [Code and full write-up](https://github.com/desireodion/llm-economic-dashboard)
- Python · pandas · PostgreSQL · Plotly · Streamlit
+ 💾Python · pandas · PostgreSQL · Plotly · Streamlit
 
 ### How I work
 
@@ -48,7 +48,7 @@ A practice analysis of a fictional UK investment firm: building a normalized Pos
 
 <!-- TODO: replace "Repo coming soon" with the link once you push it -->
 
-## ᓚᘏᗢ Toolbox
+## 🧰Toolbox
 
 <p>
   <img src="https://skillicons.dev/icons?i=py,postgres,git,github,jupyternotebook,vscode" />
@@ -58,7 +58,7 @@ A practice analysis of a fictional UK investment firm: building a normalized Pos
 - **Visualization and apps:** Plotly, Streamlit, Excel dashboards
 - **Workflow:** Git and GitHub, Jupyter, VS Code
 
-## (o゜▽゜)o☆ Currently learning
+## 📜 Currently learning
 
 - Going deeper with SQL and Python for analysis
 - Dashboard design and storytelling, including a BI tool such as Power BI or Tableau
